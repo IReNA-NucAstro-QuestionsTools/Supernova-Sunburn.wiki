@@ -8,8 +8,8 @@ git clone "$[https://github.com/IReNA-NucAstro-QuestionsTools/Supernova-Sunburn.
 Requirements
 install WinNet version from 2025
 Dependencies
--Linux or WSL
--Docker for Mac
+- Linux or WSL
+- Docker for Mac
 - Python 
 
 ## Build Instruction
