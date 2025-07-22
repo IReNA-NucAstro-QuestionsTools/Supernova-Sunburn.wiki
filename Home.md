@@ -10,6 +10,9 @@ Based of the CCSN_explosive_burning_paramenters in WinNet, we added neutrino int
 
 git clone "$[https://github.com/IReNA-NucAstro-QuestionsTools/Supernova-Sunburn.git]"
 
+
+
+
 Requirements
 - install WinNet version from 2025
  
@@ -33,6 +36,10 @@ Includes:
 - Weak interactions
 - neutrino interactions
 EOF
+## Preset CCSN Parameters, Ye = 0.498
+https://github.com/user-attachments/assets/d70b420c-d6cc-4a4b-aed2-eedc6df89205
+
+
 ## Ye of 0.6
 
 https://github.com/user-attachments/assets/d307d2f1-1eab-4e65-b2dc-d8c4defaff34
