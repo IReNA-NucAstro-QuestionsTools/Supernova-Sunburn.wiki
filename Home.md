@@ -23,7 +23,7 @@ Dependencies
 - Python 
 
 # How to run
-
+Edit lines 99-100 to match your directory for the reaction data files.
 python3 winnet_movie.py --interval=100  -i ../../runs/Working_CCSN_explosive_burning_parametrized_neup_on2/
 
 
