@@ -25,6 +25,11 @@ The network solves the abundance evolution:
 
  [Watch simulation demo (MP4)](https://github.com/IReNA-NucAstro-QuestionsTools/Supernova-Sunburn.git/CCSN_Ye_04.mp4)
 
+<video width="640" height="360" controls>
+  <source src="https://github.com/IReNA-NucAstro-QuestionsTools/Supernova-Sunburn.git/CCSN_Ye_04.mp4" type="video/mp4">
+  Your browser does not support the video tag.
+</video>
+
 
 \[
 \\frac{dY_i}{dt} = \sum_j R_{ij}(T,\\rho) Y_j
