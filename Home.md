@@ -40,3 +40,7 @@ https://github.com/user-attachments/assets/d307d2f1-1eab-4e65-b2dc-d8c4defaff34
 
 https://github.com/user-attachments/assets/0f0a5ae7-55d7-4e34-8bc5-31e79464ec85
 
+
+#Relevant Publications
+Citation Alexander Friedland et al JCAP02(2025)005
+DOI 10.1088/1475-7516/2025/02/005
