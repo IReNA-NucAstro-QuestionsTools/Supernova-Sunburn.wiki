@@ -1,7 +1,9 @@
 
 
  # Team Supernova Sunburn
+
 IReNA NucAstro Hackathon 2025
+
 Authors Brendon, Sean, Ryan
 
 Based of the CCSN_explosive_burning_paramenters , we added neutrino interactions as seen in the MRSN neup process file. We then altered the Ye from 0.4 to 0.6 to see effect on nucleosynthesis
@@ -9,8 +11,10 @@ Based of the CCSN_explosive_burning_paramenters , we added neutrino interactions
 git clone "$[https://github.com/IReNA-NucAstro-QuestionsTools/Supernova-Sunburn.git]"
 
 Requirements
-install WinNet version from 2025
- Dependencies
+- install WinNet version from 2025
+ 
+
+Dependencies
 - Linux or WSL
 - Docker for Mac
 - Python 
@@ -20,11 +24,8 @@ install WinNet version from 2025
 python3 winnet_movie.py --interval=5  -i ../../runs/Working_CCSN_explosive_burning_parametrized_neup_on2/
 
 
-
 #  Physical Model
 Core Collapse SuperNova
-The network solves the abundance evolution:
-
 
 Includes:
 - REACLIB-based rates
