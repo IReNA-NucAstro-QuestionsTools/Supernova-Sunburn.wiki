@@ -11,26 +11,16 @@ cd "$TMP_DIR" || exit
 
 echo "📄 Creating wiki pages..."
 
-# Create Home.md
-cat << EOF > Home.md
-# 🔥 Nuclear Reaction Network for Core-Collapse Supernovae (CCSN)
-
-Welcome to the wiki for the \`$REPO\` reaction network code.  
-This project models nucleosynthesis and thermonuclear flows in CCSN environments.
-
-📚 Explore the pages in the sidebar to get started!
-EOF
 
 # Create Installation.md
 cat << EOF > Installation.md
 # ⚙️ Installation
-
+install WinNet version from 2025
 ## Dependencies
 
-- C++17 compiler
-- CMake
-- Boost, Eigen
-- Python 3 (for plotting)
+-Linux or WSL
+-Docker for Mac
+- Python 
 
 ## Build Instructions
 
@@ -45,11 +35,8 @@ EOF
 
 # Create Usage.md
 cat << EOF > Usage.md
-# 🚀 Usage
-
-\`\`\`bash
-./network_solver input.yaml
-\`\`\`
+# Usage
+python3 winnet_movie.py --interval=5  -i ../../runs/Working_CCSN_explosive_burning_parametrized_neup_on2/
 
 See [Input Format](Input-Format) for more.
 EOF
