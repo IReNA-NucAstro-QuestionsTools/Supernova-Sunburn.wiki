@@ -3,14 +3,9 @@
  # Team Supernova Sunburn
 IReNA NucAstro Hackathon 2025
 
-echo " Cloning wiki repo..."
-rm -rf "$TMP_DIR"
-git clone "$[https://github.com/IReNA-NucAstro-QuestionsTools/Supernova-Sunburn.git]" "$TMP_DIR"
+git clone "$[https://github.com/IReNA-NucAstro-QuestionsTools/Supernova-Sunburn.git]"
 
-cd "$TMP_DIR" || exit
-
-echo "Creating wiki pages..."
-Installation
+Requirements
 install WinNet version from 2025
 Dependencies
 -Linux or WSL
@@ -19,14 +14,13 @@ Dependencies
 
 ## Build Instruction
 
-# sage
+# How to run
 python3 winnet_movie.py --interval=5  -i ../../runs/Working_CCSN_explosive_burning_parametrized_neup_on2/
 
-See [Input Format](Input-Format) for more.
-EOF
+
 
 #  Physical Model
-
+Core Collapse SuperNova
 The network solves the abundance evolution:
 
 \[
@@ -39,9 +33,3 @@ Includes:
 - Weak interactions
 -neutrino interactions
 EOF
-
-# Commit and push (in case you forgot)
-echo "Committing and pushing to GitHub..."
-git add .
-git commit -m "Initialize CCSN Network Wiki"
-git push origin main
