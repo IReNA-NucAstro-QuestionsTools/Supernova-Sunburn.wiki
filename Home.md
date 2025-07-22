@@ -37,7 +37,10 @@ Includes:
 - neutrino interactions
 EOF
 ## Preset CCSN Parameters, Ye = 0.498
-https://github.com/user-attachments/assets/d70b420c-d6cc-4a4b-aed2-eedc6df89205
+
+
+https://github.com/user-attachments/assets/9e94758d-c848-4ffc-b031-a5f011b33f23
+
 
 
 ## Ye of 0.6
