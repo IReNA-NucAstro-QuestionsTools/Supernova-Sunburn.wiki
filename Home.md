@@ -1,12 +1,11 @@
-Welcome to the Supernova-Sunset wiki!
 
-#!/bin/bash
 
-IReNA NucAstro Hackathon Team Supernova Sunburn
+ # Team Supernova Sunburn
+IReNA NucAstro Hackathon 2025
 
 echo "📁 Cloning wiki repo..."
 rm -rf "$TMP_DIR"
-git clone "$GITURL" "$TMP_DIR"
+git clone "$[https://github.com/IReNA-NucAstro-QuestionsTools/Supernova-Sunburn.git]" "$TMP_DIR"
 
 cd "$TMP_DIR" || exit
 
