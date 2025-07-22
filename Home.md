@@ -1,6 +1,6 @@
 
 
- ## Team Supernova Sunburn
+#  Team Supernova Sunburn
 
 IReNA NucAstro Hackathon 2025
 
