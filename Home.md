@@ -23,13 +23,17 @@ python3 winnet_movie.py --interval=5  -i ../../runs/Working_CCSN_explosive_burni
 Core Collapse SuperNova
 The network solves the abundance evolution:
 
- [Watch simulation demo (MP4)](https://github.com/IReNA-NucAstro-QuestionsTools/Supernova-Sunburn.git/CCSN_Ye_04.mp4)
+https://github.com/IReNA-NucAstro-QuestionsTools/Supernova-Sunburn.git/CCSN_Ye_04.mp4
+
+ [Watch simulation demo (MP4)](https://github.com/IReNA-NucAstro-QuestionsTools/Supernova-Sunburn/CCSN_Ye_04.mp4)
 
 <video width="640" height="360" controls>
   <source src="https://github.com/IReNA-NucAstro-QuestionsTools/Supernova-Sunburn.git/CCSN_Ye_04.mp4" type="video/mp4">
   Your browser does not support the video tag.
 </video>
 
+[Your Video Title](https://github.com/USERNAME/REPOSITORY/blob/main/path/to/your/video.mp4)
+```
 
 \[
 \\frac{dY_i}{dt} = \sum_j R_{ij}(T,\\rho) Y_j
