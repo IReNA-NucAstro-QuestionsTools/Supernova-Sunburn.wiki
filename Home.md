@@ -2,10 +2,7 @@ Welcome to the Supernova-Sunset wiki!
 
 #!/bin/bash
 
-# === CONFIGURATION ===
-REPO="yourusername/ccsn-network"  # Replace with your repo name
-TMP_DIR="./temp_wiki"
-GITURL="https://github.com/$REPO.wiki.git"
+IReNA NucAstro Hackathon Team Supernova Sunburn
 
 echo "📁 Cloning wiki repo..."
 rm -rf "$TMP_DIR"
