@@ -2,9 +2,15 @@
 
 #  Team Supernova Sunburn
 
-IReNA NucAstro Hackathon 2025
+            IReNA NucAstro Hackathon 2025
 
-Authors Brendon, Sean, Ryan
+Authors Brendon M. Kaniecki, Sean Byrne, Ryan Amberger
+
+The first IReNA Nuclear Asto Questions an tools Hackathon ran on beaver island Mi in 2025.
+This page was created to demenstrate what, why and how we participated in this week long adventure. 
+Our group worked with WinNet which is a single zone nuclear reaction network.
+
+[Link Text](https://nuc-astro.github.io/WinNet/)
 
 Based of the CCSN_explosive_burning_paramenters in WinNet, we added neutrino interactions, as seen in the MRSN neup process file. We then altered the Ye from 0.4 to 0.6 to see effect on nucleosynthesis
 
