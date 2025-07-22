@@ -21,7 +21,7 @@ Dependencies
 
 # How to run
 
-python3 winnet_movie.py --interval=5  -i ../../runs/Working_CCSN_explosive_burning_parametrized_neup_on2/
+python3 winnet_movie.py --interval=100  -i ../../runs/Working_CCSN_explosive_burning_parametrized_neup_on2/
 
 
 #  Physical Model
