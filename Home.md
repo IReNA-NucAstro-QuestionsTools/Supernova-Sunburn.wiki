@@ -15,6 +15,13 @@ Dependencies
 ## Build Instruction
 
 # How to run
+
+https://github.com/user-attachments/assets/c355ccf8-2d70-426e-a336-4007b3da1d7a
+
+
+https://github.com/user-attachments/assets/bca7b141-5240-4574-8cff-08409f40b9bc
+
+
 python3 winnet_movie.py --interval=5  -i ../../runs/Working_CCSN_explosive_burning_parametrized_neup_on2/
 
 
