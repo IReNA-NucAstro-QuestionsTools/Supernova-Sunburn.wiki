@@ -14,10 +14,11 @@ Our group worked with WinNet which is a single zone nuclear reaction network.
 
 Based of preset paramenter file, CCSN_explosive_burning_paramenters in WinNet, we added neutrino interactions, as seen in the MRSN neup parameter file. We then altered the Ye from 0.4 to 0.6 to see effect on nucleosynthesis and the abundance pattern.
 
+#Resources
+
+The edited parameter file can be found in the github repository : 
+
 git clone "$[https://github.com/IReNA-NucAstro-QuestionsTools/Supernova-Sunburn.git]"
-
-
-
 
 Requirements
 - install WinNet version from 2025
