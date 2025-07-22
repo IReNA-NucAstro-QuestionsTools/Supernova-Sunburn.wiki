@@ -10,9 +10,9 @@ The first IReNA Nuclear Asto Questions an tools Hackathon ran on beaver island M
 This page was created to demenstrate what, why and how we participated in this week long adventure. 
 Our group worked with WinNet which is a single zone nuclear reaction network.
 
-[Link Text](https://nuc-astro.github.io/WinNet/)
+[WinNet Documentation](https://nuc-astro.github.io/WinNet/)
 
-Based of the CCSN_explosive_burning_paramenters in WinNet, we added neutrino interactions, as seen in the MRSN neup process file. We then altered the Ye from 0.4 to 0.6 to see effect on nucleosynthesis
+Based of preset paramenter file, CCSN_explosive_burning_paramenters in WinNet, we added neutrino interactions, as seen in the MRSN neup parameter file. We then altered the Ye from 0.4 to 0.6 to see effect on nucleosynthesis and the abundance pattern.
 
 git clone "$[https://github.com/IReNA-NucAstro-QuestionsTools/Supernova-Sunburn.git]"
 
