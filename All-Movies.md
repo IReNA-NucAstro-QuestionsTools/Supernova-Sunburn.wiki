@@ -30,6 +30,9 @@ https://github.com/user-attachments/assets/70880eb4-cb64-4f93-944e-6c8277b75a79
 # Ye=0.70
 
 
+https://github.com/user-attachments/assets/be7ee5e6-a17b-4e41-a966-683a77e65ec2
+
+
 # Ye=0.80
 
 
