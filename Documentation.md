@@ -4,16 +4,15 @@ We based our work off of preset parameter file Example_CCSN_wind_bliss.par in Wi
 
 The edited parameter file can be found in the github repository : 
 
-git clone "$[https://github.com/IReNA-NucAstro-QuestionsTools/Supernova-Sunburn.git]"
+git clone https://github.com/IReNA-NucAstro-QuestionsTools/Supernova-Sunburn.git
 
 Requirements
-- install WinNet version from 2025
+- install [WinNet](https://nuc-astro.github.io/WinNet/index.html) version from 2025
  
-
 Dependencies
 - Linux or WSL
 - Docker for Mac
-- Python 
+- Python 3.10 or newer
 
 # How to run
 1. Edit lines 87-97 in the par files to match your directory for the reaction data files.
@@ -32,7 +31,6 @@ Includes:
 EOF
 ## Preset CCSN Parameters, Ye = 0.498
 
-<img width="448" height="448" alt="EnviromentInfo" src="https://github.com/user-attachments/assets/76922aa8-5b38-47dd-881f-283fbf321aab" />
 
 https://github.com/user-attachments/assets/9e94758d-c848-4ffc-b031-a5f011b33f23
 
