@@ -1,4 +1,4 @@
-$<E_\bar{\nu} = \frac{L_\bar{\nu} Y_e <E_(\nu)> <\sigma_(\bar{\nu}_e p)>}{L_(\nu)<> (1-Y_e) <\sigma_(\nu n)>}
+$<E_\bar{\nu} = \frac{L_\bar{\nu} Y_e <E_(\nu)> <\sigma_(\bar{\nu}_e p)>}{L_(\nu)<> (1-Y_e) <\sigma_(\nu n)>}$
 
 Default parameters
 ***
