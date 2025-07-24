@@ -32,6 +32,7 @@ Includes:
 EOF
 ## Preset CCSN Parameters, Ye = 0.498
 
+<img width="448" height="448" alt="EnviromentInfo" src="https://github.com/user-attachments/assets/76922aa8-5b38-47dd-881f-283fbf321aab" />
 
 https://github.com/user-attachments/assets/9e94758d-c848-4ffc-b031-a5f011b33f23
 
