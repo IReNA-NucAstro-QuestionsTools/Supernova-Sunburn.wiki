@@ -3,7 +3,6 @@
 # [Documentation](https://github.com/IReNA-NucAstro-QuestionsTools/Supernova-Sunburn/wiki/Documentation)
 # [Procedure / Lessons Learned](https://github.com/IReNA-NucAstro-QuestionsTools/Supernova-Sunburn/wiki/Procedure---Lessons-Learned)
 # [References](https://github.com/IReNA-NucAstro-QuestionsTools/Supernova-Sunburn/wiki/References)
-* [📚 References](https://github.com/IReNA-NucAstro-QuestionsTools/Supernova-Sunburn/wiki/References#-references)
 # [Science Questions](https://github.com/IReNA-NucAstro-QuestionsTools/Supernova-Sunburn/wiki/Science-Questions)
 # [Specific Calculations](https://github.com/IReNA-NucAstro-QuestionsTools/Supernova-Sunburn/wiki/Specific-Calculations)
 # [All Movies](https://github.com/IReNA-NucAstro-QuestionsTools/Supernova-Sunburn/wiki/All-Movies)
