@@ -8,7 +8,7 @@
 6. Tianshu Wang and Adam Burrows 2024 ApJ 962 71, DOI 10.3847/1538-4357/ad12b8
 7. Shiv K. Subedi et al 2020 ApJ 898 5. DOI 10.3847/1538-4357/ab9745
 8. Suliga, Anna M. et al 2025 Phys. Rev. Lett. 134, 241002 – Published 18 June, 2025. DOI: https://doi.org/10.1103/gnp5-4y8k
-9.
+9. J. Bliss et al 2018 ApJ 855 135 DOI 10.3847/1538-4357/aaadbe
 10
 11.
 12.
