@@ -19,7 +19,7 @@ https://github.com/user-attachments/assets/7dddc190-6b47-451b-9b3b-ad06787259c7
 https://github.com/user-attachments/assets/6608938f-027f-4818-9fbf-64e9747d78d4
 
 # Ye=0.60
-https://github.com/user-attachments/assets/cd3720e0-e2b7-4d65-9ace-18a371427dc7
+https://github.com/user-attachments/assets/2fe1cd26-9e33-4441-a789-f4e46906bdf2
 
 # Ye=0.70
 
