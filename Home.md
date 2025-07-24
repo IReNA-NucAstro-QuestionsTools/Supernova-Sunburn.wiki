@@ -2,17 +2,17 @@
 
 #  Team Supernova Sunburn
 
-            IReNA NucAstro Hackathon 2025
+            [IReNA NucAstro Hackathon 2025](https://github.com/IReNA-NucAstro-QuestionsTools)
 
 Authors Brendon M. Kaniecki, Sean Byrne, Ryan Amberger
 
-The first IReNA Nuclear Asto Questions an tools Hackathon ran on beaver island Mi in 2025.
-This page was created to demenstrate what, why and how we participated in this week long adventure. 
+The first IReNA Nuclear Astro Open Questions and Research Tools Hackathon ran on beaver island Mi in July 2025.
+This page was created to demonstrate what, why, and how we participated in this week long adventure. 
 Our group worked with WinNet which is a single zone nuclear reaction network.
 
 [WinNet Documentation](https://nuc-astro.github.io/WinNet/)
 
-Based of preset paramenter file, CCSN_explosive_burning_paramenters in WinNet, we added neutrino interactions, as seen in the MRSN neup parameter file. We then altered the Ye from 0.4 to 0.6 to see effect on nucleosynthesis and the abundance pattern.
+Based off of preset parameter file Example_CCSN_wind_bliss.par in WinNet, we added neutrino interactions, as seen in the Example_MRSN_nup_process_obergaulinger.par file. We then altered the Ye from 0.2 to 0.9 to see effect on nucleosynthesis and the abundance pattern.
 
 # Resources
 
@@ -30,9 +30,10 @@ Dependencies
 - Python 
 
 # How to run
-Edit lines 99-100 to match your directory for the reaction data files.
-python3 winnet_movie.py --interval=100  -i ../../runs/Working_CCSN_explosive_burning_parametrized_neup_on2/
-
+1. Edit lines 87-97 in the par files to match your directory for the reaction data files.
+2. Change line 114 Enuebar to match the value corresponding to the Ye value in the trajectory file. The correct Enuebar value can be found by running Ecalc.py
+3. In main WinNet directory run  python3 makerun.py -p Working_CCSN_wind_bliss.par -r 'name for output dir'
+4. In /WinNet/bin/movie_script run  python3 winnet_movie.py -i ../../'name for output dir'/ --save --output='name for movie.mp4' --interval=60
 
 #  Physical Model
 Core Collapse SuperNova
