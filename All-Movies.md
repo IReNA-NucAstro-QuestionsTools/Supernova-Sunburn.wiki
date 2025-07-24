@@ -21,13 +21,25 @@ https://github.com/user-attachments/assets/6608938f-027f-4818-9fbf-64e9747d78d4
 # Ye=0.60
 https://github.com/user-attachments/assets/2fe1cd26-9e33-4441-a789-f4e46906bdf2
 
+# Ye=0.65
+
+https://github.com/user-attachments/assets/70880eb4-cb64-4f93-944e-6c8277b75a79
+
+
+
 # Ye=0.70
 
 
 # Ye=0.80
 
 
+https://github.com/user-attachments/assets/4c5f03d0-e191-4430-99b9-db6f32847e5e
+
+
 # Ye=0.90
+
+https://github.com/user-attachments/assets/593ef400-a41b-4255-bf4b-ae7de39366f4
+
 
 
 # Bonus: Ye=0.40 with flow
