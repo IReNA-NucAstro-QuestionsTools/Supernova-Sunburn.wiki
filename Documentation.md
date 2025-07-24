@@ -4,9 +4,8 @@ We based our work off of preset parameter file Example_CCSN_wind_bliss.par in Wi
 
 The edited parameter file can be found in the github repository : 
 
-            https://github.com/IReNA-NucAstro-QuestionsTools
+            git clone https://github.com/IReNA-NucAstro-QuestionsTools/Supernova-Sunburn.git
 
-git clone https://github.com/IReNA-NucAstro-QuestionsTools/Supernova-Sunburn.git
 
 Requirements
 - install [WinNet](https://nuc-astro.github.io/WinNet/index.html) version from 2025
