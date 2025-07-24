@@ -2,7 +2,7 @@
 
 #  Team Supernova Sunburn
 
-            [IReNA NucAstro Hackathon 2025](https://github.com/IReNA-NucAstro-QuestionsTools)
+            https://github.com/IReNA-NucAstro-QuestionsTools
 
 Authors Brendon M. Kaniecki, Sean Byrne, Ryan Amberger
 
