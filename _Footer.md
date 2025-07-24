@@ -1,5 +1,6 @@
-$<E_\bar{\nu} = \frac{L_\bar{\nu} Y_e <E_(\nu)> <\sigma_(\bar{\nu}_e p)>}{L_(\nu)<> (1-Y_e) <\sigma_(\nu n)>}$
-
+$
+\left< E_{\bar{\nu}}\right> = \frac{L_{\bar{\nu}}Y_{e}\left<E_{\nu}\right>\left<\sigma_{\bar{\nu}_{e}p}\right>}{L_{\nu}(1-Y_{e})\left<\sigma_{\nu_{e}n}\right>}
+$
 Default parameters
 ***
 ![par_default](https://github.com/user-attachments/assets/6aa6d269-bbe1-4413-b0a3-a120124ca0b8)
