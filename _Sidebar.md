@@ -1,0 +1,2 @@
+# [Home](https://github.com/IReNA-NucAstro-QuestionsTools/Supernova-Sunburn/wiki)
+* [team-supernova-sunburn](https://github.com/IReNA-NucAstro-QuestionsTools/Supernova-Sunburn/wiki#team-supernova-sunburn)
