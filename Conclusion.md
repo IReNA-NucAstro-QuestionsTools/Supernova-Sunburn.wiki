@@ -1,1 +1,1 @@
-We (will) Did It!
+Initial Ye is shown to have a significant impact on What nuclei are produced in a Core Collapse Supernova. 
