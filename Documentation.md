@@ -11,8 +11,7 @@ Requirements
 - install [WinNet](https://nuc-astro.github.io/WinNet/index.html) version from 2025
  
 Dependencies
-- Linux or WSL
-- Docker for Mac
+- Linux, WSL for windows, or Docker for Mac
 - Python 3.10 or newer
 
 # How to run
