@@ -1,9 +1,12 @@
 # Introduction
 
-We took an exsisting simulation in WinNet based on r-process in CCSN winds[1]. We then modified the parameter file and trajectory files to vary the Ye to investigate how sensitive the abundance patternes and pathways with to the Ye value.
+We took an exsisting simulation in WinNet based on r-process in CCSN winds[1]. We then modified the parameter file and trajectory files to vary the Ye to investigate how sensitive the abundance patternes and pathways with to the Ye value. Below is a step by step guide to how we made these calculations.
 
 Move Working_CCSN_wind_bliss.par file to /WinNet/par/ and all Traj_CPR2_*.txt files to /WinNet/data/Example_data/Working_CCSN_wind_bliss/
+Each Traj_CPR2_*.txt was altered to change the last column to the Ye desired at the start of the calculation. 
+
 # How to run
+
 1. Edit lines 87-97 in the Working_CCSN_wind_bliss.par files to match your directory for the reaction data files. Start with Traj_CPR2_Ye_0.20.txt.
 2. Change line 114 Enuebar to match the value corresponding to the Ye value in the trajectory file. The correct Enuebar value can be found by running Ecalc.py
 3. In main WinNet directory run
