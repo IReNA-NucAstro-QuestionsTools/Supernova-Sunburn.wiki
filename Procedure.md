@@ -27,5 +27,18 @@ The original plan was to use:
 
        python3 makerun.py -p Working_CCSN_explosive_burning_nup.par -r 'name for output dir'
 
-This file was used to see the $\bar{\nu}$ p process, given there was no neutrino interaction incoperated. One day was spent altering the parameter file and exploring the nuflag settings. This taught us that the nuflag 3 or 4 utalize similar reaction rate information. After many 
+This file was used to see the $\bar{\nu}$ p process, given there was no neutrino interaction incoperated. One day was spent altering the parameter file and exploring the nuflag settings. This taught us that the nuflag 3 or 4 utalize similar reaction rate information. After altering the parameter file to extremes , we did not see the breakthrough to higher A values that is a major attribute of the nutrino interaction in extreme enviroments. 
 
+# NuFlag 2
+
+<img width="446" height="248" alt="nuflag2" src="https://github.com/user-attachments/assets/0d6d443b-5f71-42a0-80aa-63b982dec830" />
+
+# NuFlag 3
+
+<img width="449" height="251" alt="nuflag3" src="https://github.com/user-attachments/assets/4e7e03da-4b74-4fe1-b12f-3c110cad7e3c" />
+
+# NuFlag 4
+
+<img width="479" height="256" alt="nuflag4" src="https://github.com/user-attachments/assets/f9cedbe7-eaae-4fdc-9475-58087bd646f3" />
+
+NuFlag 4 had the most reactions 
