@@ -44,7 +44,10 @@ This file was used to see the $\bar{\nu}$ p process, given there was no neutrino
 NuFlag 4 had the most neutrino rates utilalized but focuses on neutral charge reaction rather than charged particle reactions. We utalized NuFlag 3 for all the simulations after seeing the very small difference between NuFlag 3 and 4. More information can be found in the WinNet manual.
 --more time would include risidul plot --
 
-https://github.com/user-attachments/assets/58d6cede-5bfb-45d3-aad7-bc9d7040d5ab
+
+
+https://github.com/user-attachments/assets/4d7689b0-388e-44ac-b4fe-6032ad20da8d
+
 
 Above is the CCSN_explosive file that was changed to match MRSN parameters to look for the $\bar{\nu}$ p process. Below that will be the MRSN to directly compare the $\bar{\nu}$ p process to what we saw. After some time we discovered that turning the neutrinos on properly for this file would take more time that alloted here. Also the neutrino interactions where not in the scope or design of this file. For this reason we moved to the CCSN wind file.
 
