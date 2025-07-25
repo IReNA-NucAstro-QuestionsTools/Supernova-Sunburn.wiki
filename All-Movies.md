@@ -44,6 +44,12 @@ https://github.com/user-attachments/assets/4c5f03d0-e191-4430-99b9-db6f32847e5e
 https://github.com/user-attachments/assets/593ef400-a41b-4255-bf4b-ae7de39366f4
 
 
+#The Abundance pattern for all simulations above
+
+<img width="806" height="490" alt="Abundances of All" src="https://github.com/user-attachments/assets/ab143290-d76c-43eb-99e5-b9cfa610a474" />
+
+
+
 
 # Bonus: Ye=0.40 with flow
 https://github.com/user-attachments/assets/4a1b3e34-2b91-429b-bcac-cf05504cf823
