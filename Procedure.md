@@ -27,6 +27,7 @@ The original plan was to use:
 
        python3 makerun.py -p Working_CCSN_explosive_burning_nup.par -r 'name for output dir'
 
+This file took us ~45 minutes to run per setting.
 This file was used to see the $\bar{\nu}$ p process, given there was no neutrino interaction incoperated. One day was spent altering the parameter file and exploring the nuflag settings. This taught us that the nuflag 3 or 4 utalize similar reaction rate information. After altering the parameter file to extremes , we did not see the breakthrough to higher A values that is a major attribute of the nutrino interaction in extreme enviroments. 
 
 # NuFlag 2
