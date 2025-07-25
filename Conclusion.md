@@ -7,3 +7,4 @@ As you become more extreme in either direction from Ye , you produce higher A an
 
 <img width="805" height="471" alt="YeEverySim" src="https://github.com/user-attachments/assets/d0534165-9c35-44a4-a80b-a8025fdb754b" />
 
+The change in Ye over time is different for different preset Ye values. Above you can see that the Ye values have more drastic changes over time when starting further away from 0.5, with the exception of 0.9. This is due to many things, free neutrons being unstable, nucleons being trapped in the formation of nuclei and the neutrinos luminosity ratios and energy ratios. 
