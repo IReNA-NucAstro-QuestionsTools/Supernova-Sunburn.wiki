@@ -1,6 +1,6 @@
 # Test Space Background
 To properly explore the desired sample space there were a few quantities that needed to be found. The supporting paper that accompanies the example simulation that our sensitivity study draws from outlines the connection between the electron fraction, $Y_{e}$, and number luminosity, $L^{n}_{\nu}$ (Bliss Eq 6). The number luminosity is given by the For each simulation run we sought to test a wide range of electron fractions. To accomplish this we reworked the relevant equation to solve for electron antineutrino energy,
 
-$\left<E_{\bar{\nu}}\right> = \frac{L_{\bar{\nu}}}{b}$
+$\left<E_{\bar{\nu}}\right> = \frac{L_{\bar{\nu}} Y_{e}}{b}$
 
 where the 
