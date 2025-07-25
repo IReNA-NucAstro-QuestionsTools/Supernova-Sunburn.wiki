@@ -2,7 +2,7 @@ We based our work off of preset parameter file Example_CCSN_wind_bliss.par in Wi
 
 # Resources
 
-The edited parameter files can be found in the github repository : 
+The edited parameter file can be found in the github repository : 
 
             git clone https://github.com/IReNA-NucAstro-QuestionsTools/Supernova-Sunburn.git
 
@@ -29,20 +29,23 @@ Includes:
 - Weak interactions
 - neutrino interactions
 EOF
-# Preset CCSN Parameters, Ye = 0.498
+# Preset CCSN winds Parameters, Ye = 0.41
 
 
-https://github.com/user-attachments/assets/9e94758d-c848-4ffc-b031-a5f011b33f23
+https://github.com/user-attachments/assets/fd8c38b8-fddd-47e9-8cce-d365948554c3
+
+Seen above this simulation was used to explore the possibility of the r-process as the Ye fraction is driven towards neutron rich during CCSN[1]. Other papers have varied the Ye in CCSN from 0.4 to 0.65 to explore possible reaction pathways to explain different abundances[1,4,10]. 
+
 
 # Details on the enviroment
 
 <img width="448" height="448" alt="EnviromentInfo" src="https://github.com/user-attachments/assets/78bda076-8e10-48b5-a875-a60c1dcf84a3" />
 
-Above are plots discribing the enviroment through the forst 3000 seconds.
+Above are plots discribing the enviroment through the forst 3000 seconds. The Yn quickly drops as the Yp rises. The Ye incorperates all the protons and neutrons in the system, some are trapped in nuclei. You can see the production of heavier nuclei in Yhvy. This being an explosive enviroment both the temperature and density rapidly decrease within seconds, along with the entropy.
 
 <img width="602" height="395" alt="Abundance41" src="https://github.com/user-attachments/assets/975735a0-2f81-4abf-8484-58f678461a96" />
 
-The Abundance given the present Ye = 0.41 and only using charged particle interactions.
+The Abundance given the present Ye = 0.41 and only using charged particle interactions. Without the neutrino interactions CCSN only produce up to A ~ 57.
 <img width="656" height="385" alt="Ye41" src="https://github.com/user-attachments/assets/23d86548-5186-4846-9e0b-ab85358a8fe2" />
 
 The Ye Shifts up back towards 0.5 as time evolves.
