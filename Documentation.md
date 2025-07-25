@@ -2,7 +2,7 @@ We based our work off of preset parameter file Example_CCSN_wind_bliss.par in Wi
 
 # Resources
 
-The edited parameter file can be found in the github repository : 
+The edited parameter files can be found in the github repository : 
 
             git clone https://github.com/IReNA-NucAstro-QuestionsTools/Supernova-Sunburn.git
 
