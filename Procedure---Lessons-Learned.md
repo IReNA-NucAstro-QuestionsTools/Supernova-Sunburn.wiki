@@ -1,4 +1,15 @@
-Run WinNet
+Move Working_CCSN_wind_bliss.par file to /WinNet/par/ and all Traj_CPR2_*.txt files to /WinNet/data/Example_data/Working_CCSN_wind_bliss/
+# How to run
+1. Edit lines 87-97 in the Working_CCSN_wind_bliss.par files to match your directory for the reaction data files.
+2. Change line 114 Enuebar to match the value corresponding to the Ye value in the trajectory file. The correct Enuebar value can be found by running Ecalc.py
+3. In main WinNet directory run
+
+       python3 makerun.py -p Working_CCSN_wind_bliss.par -r 'name for output dir'
+
+4. In /WinNet/bin/movie_script run
+
+       python3 winnet_movie.py -i ../../'name for output dir'/ --save --output='name for movie.mp4' --interval=60
+
 
 CCSN Ye set to 0.9
 
