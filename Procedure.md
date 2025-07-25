@@ -19,6 +19,8 @@ Each Traj_CPR2_*.txt was altered to change the last column to the Ye desired at 
 
 5. Repeat steps 1-4 for each Traj_CPR2_Ye_*.txt and Enubar
 
+6. The Plot_me_Ye_range.py can be used to see the output from these, there is some documentation in that code for how to use the plotting code.  
+
 CCSN Ye set to 0.9
 
 https://github.com/user-attachments/assets/ee7e55cf-d9b1-4569-a6fa-472a8706ebf2
