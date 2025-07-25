@@ -1,6 +1,6 @@
 # [Home](https://github.com/IReNA-NucAstro-QuestionsTools/Supernova-Sunburn/wiki)
 # [Documentation](https://github.com/IReNA-NucAstro-QuestionsTools/Supernova-Sunburn/wiki/Documentation)
-# [Procedure](https://github.com/IReNA-NucAstro-QuestionsTools/Supernova-Sunburn/wiki/Procedure---Lessons-Learned)
+# [Procedure](https://github.com/IReNA-NucAstro-QuestionsTools/Supernova-Sunburn/wiki/Procedure)
 # [References](https://github.com/IReNA-NucAstro-QuestionsTools/Supernova-Sunburn/wiki/References)
 # [Specific Calculations](https://github.com/IReNA-NucAstro-QuestionsTools/Supernova-Sunburn/wiki/Specific-Calculations)
 # [Conclusion](https://github.com/IReNA-NucAstro-QuestionsTools/Supernova-Sunburn/wiki/Conclusion)
