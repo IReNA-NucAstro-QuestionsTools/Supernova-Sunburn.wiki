@@ -46,7 +46,10 @@ NuFlag 4 had the most neutrino rates utilalized but focuses on neutral charge re
 
 
 
-https://github.com/user-attachments/assets/4d7689b0-388e-44ac-b4fe-6032ad20da8d
+
+https://github.com/user-attachments/assets/11167400-8144-40ec-b83a-dcb5e4ccbab9
+
+
 
 
 Above is the CCSN_explosive file that was changed to match MRSN parameters to look for the $\bar{\nu}$ p process. Below that will be the MRSN to directly compare the $\bar{\nu}$ p process to what we saw. After some time we discovered that turning the neutrinos on properly for this file would take more time that alloted here. Also the neutrino interactions where not in the scope or design of this file. For this reason we moved to the CCSN wind file.
