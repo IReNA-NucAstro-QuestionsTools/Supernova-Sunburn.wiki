@@ -12,3 +12,9 @@ The change in Ye over time is different for different preset Ye values. Above yo
 
 # Future Directions
 We had originally intended to go from Ye 0.1 to 0.9 in steps of 0.05 but decided to reduce the range and increase the steps due to time constrains. Future work could attempt our original range with 0.05 steps or smaller for better resolution. We had also intended to set 'nuflag=5' in the parameter file to incorporate both neutral and charged particle neutrino interaction but discovered that this had not been properly implemented. Future studies could fix nuflag and study the full range of reactions we had originally intended.
+
+# Scientific Question
+
+![SeaSickness](https://github.com/user-attachments/assets/36e6f05d-263c-4fa4-87df-8965c83386e5)
+
+Being on a lake, yes it should be lake sickness, though it does not roll off the tongue as well.. Also , apparently lake sickness is a thing with algae or other lifeforms.....
