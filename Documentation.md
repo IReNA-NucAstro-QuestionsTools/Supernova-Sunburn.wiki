@@ -15,10 +15,20 @@ Dependencies
 - Python 3.10 or newer
 
 # How to run
-1. Edit lines 87-97 in the par files to match your directory for the reaction data files.
-2. Change line 114 Enuebar to match the value corresponding to the Ye value in the trajectory file. The correct Enuebar value can be found by running Ecalc.py
-3. In main WinNet directory run  python3 makerun.py -p Working_CCSN_wind_bliss.par -r 'name for output dir'
-4. In /WinNet/bin/movie_script run  python3 winnet_movie.py -i ../../'name for output dir'/ --save --output='name for movie.mp4' --interval=60
+
+1. Edit lines 87-97 in the Working_CCSN_wind_bliss.par files to match your directory for the reaction data files. Start with Traj_CPR2_Ye_0.20.txt.
+2. Change line 114 Enuebar to match the value corresponding to the Ye value in the trajectory file. The correct Enuebar value can be found by running Ecalc.py. How this value was calculated can be found in the conclusion page of this wiki.  
+3. In main WinNet directory run
+
+       python3 makerun.py -p Working_CCSN_wind_bliss.par -r 'name for output dir'
+
+4. In /WinNet/bin/movie_script run
+
+       python3 winnet_movie.py -i ../../'name for output dir'/ --save --output='name for movie.mp4' --interval=60
+
+5. Repeat steps 1-4 for each Traj_CPR2_Ye_*.txt and Enubar
+
+6. The Plot_me_Ye_range.py can be used to see the output from these, there is some documentation in that code for how to use the plotting code.  
 
 #  Physical Model
 Core Collapse SuperNova
