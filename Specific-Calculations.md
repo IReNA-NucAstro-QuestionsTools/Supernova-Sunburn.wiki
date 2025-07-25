@@ -1,2 +1,2 @@
-#Scientific Background
+# Scientific Background
 To properly explore the desired sample space there were a few quantities that needed to be found. The supporting paper that accompanies the example simulation that our sensitivity study draws from, outlines the connection between the electron fraction, $Y_{e}$, and number luminosity, $L^{n}_{\nu}$. (Bliss)
