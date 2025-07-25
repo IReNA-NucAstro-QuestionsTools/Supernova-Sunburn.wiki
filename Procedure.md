@@ -27,5 +27,5 @@ The original plan was to use:
 
        python3 makerun.py -p Working_CCSN_explosive_burning_nup.par -r 'name for output dir'
 
-This file was used to see the \nubar 
+This file was used to see the $\bar{\nu}$ 
 
