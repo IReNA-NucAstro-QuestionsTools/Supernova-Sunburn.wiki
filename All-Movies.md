@@ -46,8 +46,8 @@ https://github.com/user-attachments/assets/593ef400-a41b-4255-bf4b-ae7de39366f4
 
 # The Abundance pattern for all simulations above
 
-<img width="829" height="467" alt="Screenshot 2025-07-24 203600" src="https://github.com/user-attachments/assets/0e6d08d4-8b78-4ed9-b153-a126e89bdb81" />
 
+<img width="825" height="472" alt="Screenshot 2025-07-24 203702" src="https://github.com/user-attachments/assets/cc97602e-3a70-4fa0-9fe7-e127195a1f8e" />
 
 
 
