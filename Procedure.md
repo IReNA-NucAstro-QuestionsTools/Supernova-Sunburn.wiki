@@ -1,3 +1,7 @@
+# Introduction
+
+We took an exsisting simulation in WinNet based on r-process in CCSN winds[1]. We then modified the parameter file and trajectory files to vary the Ye to investigate how sensitive the abundance patternes and pathways with to the Ye value.
+
 Move Working_CCSN_wind_bliss.par file to /WinNet/par/ and all Traj_CPR2_*.txt files to /WinNet/data/Example_data/Working_CCSN_wind_bliss/
 # How to run
 1. Edit lines 87-97 in the Working_CCSN_wind_bliss.par files to match your directory for the reaction data files. Start with Traj_CPR2_Ye_0.20.txt.
