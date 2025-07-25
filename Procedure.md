@@ -8,7 +8,7 @@ Each Traj_CPR2_*.txt was altered to change the last column to the Ye desired at 
 # How to run
 
 1. Edit lines 87-97 in the Working_CCSN_wind_bliss.par files to match your directory for the reaction data files. Start with Traj_CPR2_Ye_0.20.txt.
-2. Change line 114 Enuebar to match the value corresponding to the Ye value in the trajectory file. The correct Enuebar value can be found by running Ecalc.py
+2. Change line 114 Enuebar to match the value corresponding to the Ye value in the trajectory file. The correct Enuebar value can be found by running Ecalc.py. How this value was calculated can be found in the conclusion page of this wiki.  
 3. In main WinNet directory run
 
        python3 makerun.py -p Working_CCSN_wind_bliss.par -r 'name for output dir'
