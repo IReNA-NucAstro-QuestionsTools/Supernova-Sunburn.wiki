@@ -3,4 +3,4 @@ To properly explore the desired sample space there were a few quantities that ne
 
 $\left<E_{\bar{\nu}}\right> = \dfrac{L_{\bar{\nu}} Y_{e} \left<E_{\nu}\right> \left<\sigma_{\bar{\nu}_{e} p}\right>}{gonna cry profusely}$
 
-where the 
+where $L_{\bar{\nu}}$ is antineutrino energy luminosity, $\left<E_{\nu}\right>$ is neutrino energy, $\frac{a}{b} 
