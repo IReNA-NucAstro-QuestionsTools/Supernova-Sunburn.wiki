@@ -29,10 +29,13 @@ Includes:
 - Weak interactions
 - neutrino interactions
 EOF
-## Preset CCSN Parameters, Ye = 0.498
+# Preset CCSN Parameters, Ye = 0.498
 
 
 https://github.com/user-attachments/assets/9e94758d-c848-4ffc-b031-a5f011b33f23
+
+# Details on the enviroment
+
 <img width="448" height="448" alt="EnviromentInfo" src="https://github.com/user-attachments/assets/78bda076-8e10-48b5-a875-a60c1dcf84a3" />
 
 Above are plots discribing the enviroment through the forst 3000 seconds.
