@@ -21,15 +21,11 @@ Each Traj_CPR2_*.txt was altered to change the last column to the Ye desired at 
 
 6. The Plot_me_Ye_range.py can be used to see the output from these, there is some documentation in that code for how to use the plotting code.  
 
-CCSN Ye set to 0.9
+# Original Plan
 
-https://github.com/user-attachments/assets/ee7e55cf-d9b1-4569-a6fa-472a8706ebf2
+The original plan was to use:
 
-CCSN winds Original
+       python3 makerun.py -p Working_CCSN_explosive_burning_nup.par -r 'name for output dir'
 
-https://github.com/user-attachments/assets/feb45814-dfc5-469d-bb83-c6e6f8b4163d
-
-CCSN 
-
-https://github.com/user-attachments/assets/75309eb7-f431-41d7-b022-55d736d023ad
+This file was used to see the \nubar 
 
