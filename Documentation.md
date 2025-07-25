@@ -48,9 +48,3 @@ The Abundance given the present Ye = 0.41 and only using charged particle intera
 The Ye Shifts up back towards 0.5 as time evolves.
 
 
-## Ye of 0.6
-
-https://github.com/user-attachments/assets/d307d2f1-1eab-4e65-b2dc-d8c4defaff34
-## Ye of 0.4
-
-https://github.com/user-attachments/assets/0f0a5ae7-55d7-4e34-8bc5-31e79464ec85
