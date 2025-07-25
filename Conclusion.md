@@ -17,4 +17,4 @@ We had originally intended to go from Ye 0.1 to 0.9 in steps of 0.05 but decided
 
 ![SeaSickness](https://github.com/user-attachments/assets/36e6f05d-263c-4fa4-87df-8965c83386e5)
 
-Being on a lake, yes it should be lake sickness, though it does not roll off the tongue as well.. Also , apparently lake sickness is a thing with algae or other lifeforms.....
+Being on a lake, yes it should be lake sickness, though it does not roll off the tongue as well.. Also , apparently lake sickness is a thing with algae or other lifeforms.....(for philip)
