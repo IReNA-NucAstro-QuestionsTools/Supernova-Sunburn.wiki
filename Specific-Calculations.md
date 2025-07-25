@@ -3,4 +3,4 @@ To properly explore the desired sample space there were a few quantities that ne
 
 $\left<E_{\bar{\nu}}\right> = \dfrac{L_{\bar{\nu}} Y_{e} \left<E_{\nu}\right> \left<\sigma_{\bar{\nu}_{e} p}\right>}{gonna cry profusely}$
 
-where $L_{\bar{\nu}}$ is antineutrino energy luminosity, $\left<E_{\nu}\right>$ is neutrino energy, $\frac{\left<\right>}{\left<\right>}$ is the cross sections ratio for electron neutrino absorption on neutrons and electron antineutrino absorption on protons respectively.  
+where $L_{\bar{\nu}}$ is antineutrino energy luminosity, $\left<E_{\nu}\right>$ is neutrino energy, $\frac{\left<\sigma_{\nu p}\right>}{\left<\sigma{\nu n}\right>}$ is the cross sections ratio for electron neutrino absorption on neutrons and electron antineutrino absorption on protons respectively.  
