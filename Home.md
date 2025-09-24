@@ -1,7 +1,7 @@
 
 
 #  Team Supernova Sunburn
-Authors Brendon M. Kaniecki, Sean Byrne, Ryan Amberger
+Authors Brendon Kaniecki, Sean Byrne, Ryan Amberger
 
 The first IReNA Nuclear Astro Open Questions and Research Tools Hackathon ran on beaver island Mi in July 2025.
 This page was created to demonstrate what, why, and how we participated in this week long adventure. 
